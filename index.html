@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width,initial-scale=1">
+
+<title>
+SwissEscape Pro
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+🇨🇭 SwissEscape Pro
+</h1>
+
+<button
+onclick="toggleMode()">
+
+🌙
+
+</button>
+
+</header>
+
+
+<section class="hero">
+
+<h2>
+Plan Your Dream Trip
+</h2>
+
+<p>
+Explore Switzerland beautifully
+</p>
+
+</section>
+
+
+<section>
+
+<h2>
+Trip Planner
+</h2>
+
+<input
+id="place"
+placeholder="Destination">
+
+<input
+id="days"
+placeholder="Days">
+
+<input
+id="budget"
+placeholder="Budget">
+
+<button
+onclick="saveTrip()">
+
+Save Trip
+
+</button>
+
+</section>
+
+
+<section>
+
+<h2>
+Travel Packages
+</h2>
+
+<select
+id="filter"
+onchange="filterCards()">
+
+<option>
+All
+</option>
+
+<option>
+Luxury
+</option>
+
+<option>
+Adventure
+</option>
+
+<option>
+Budget
+</option>
+
+</select>
+
+
+<div
+class="cards">
+
+<div
+class="card Luxury">
+
+Zurich Luxury Tour
+
+</div>
+
+<div
+class="card Adventure">
+
+Interlaken Adventure
+
+</div>
+
+<div
+class="card Budget">
+
+Geneva Budget Tour
+
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>
+Saved Trips
+</h2>
+
+<div
+id="saved">
+
+</div>
+
+</section>
+
+
+</body>
+
+<script
+src="script.js">
+
+</script>
+
+</html>
